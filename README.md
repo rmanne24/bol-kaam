@@ -40,7 +40,7 @@ BolKaam can interpret the conversation and generate a structured job record cont
 
 The worker can then review the information and manage the job without manually entering every detail.
 
-## ✨ Key Features
+##  Key Features
 
 ###  1. Voice-First Interaction
 - Natural voice-based input.
@@ -147,7 +147,7 @@ Potential impact areas include:
 
 These are intended outcomes; actual impact will need to be validated through real-world user testing and measurable deployment metrics.
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 The project is developed as a mobile-first web application.
 
@@ -158,7 +158,7 @@ The project is developed as a mobile-first web application.
 
 *Update this section with the exact libraries, AI providers, backend, and database used in the deployed implementation.*
 
-## 🔮 Future Roadmap
+##  Future Roadmap
 
 - [ ] Multilingual voice support for Indian languages.
 - [ ] WhatsApp-based business interactions.
@@ -172,7 +172,7 @@ The project is developed as a mobile-first web application.
 - [ ] Multi-user support for small service teams.
 
 
-## 📌 Project Vision
+##  Project Vision
 
 India's service workforce keeps millions of households and businesses running, yet much of its everyday work remains undocumented and difficult to manage digitally.
 
